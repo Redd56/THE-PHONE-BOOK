@@ -146,3 +146,5 @@ JimDaCrazy ||| 676767\\
 <color=pink>Vixus</color>|||FOXY (3699)\\
 <color=purple>SpacedSpec</color> ||| 906\\
 <color=blue>Moonbase__</color> ||| 2262251\\
+<color=green>GunDamned</color> ||| 45100\\
+Maroon ||| 1112166\\
