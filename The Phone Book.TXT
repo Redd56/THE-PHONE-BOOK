@@ -148,3 +148,4 @@ JimDaCrazy ||| 676767\\
 <color=blue>Moonbase__</color> ||| 2262251\\
 <color=green>GunDamned</color> ||| 45100\\
 Maroon ||| 1112166\\
+<color=#0064ff>Armature</color> ||| 7355608\\
